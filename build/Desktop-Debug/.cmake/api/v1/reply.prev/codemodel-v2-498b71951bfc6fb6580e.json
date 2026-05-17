@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-427c44c2d9b277552878.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ProjectWorkPaO",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ProjectWorkPaO::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProjectWorkPaO-Debug-a17ce84b0c653ddba7b7.json",
+					"name" : "ProjectWorkPaO",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ProjectWorkPaO_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProjectWorkPaO_autogen-Debug-03d7ab3096be1c5b2ede.json",
+					"name" : "ProjectWorkPaO_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ProjectWorkPaO_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ProjectWorkPaO_autogen_timestamp_deps-Debug-58ad8814265f2536473f.json",
+					"name" : "ProjectWorkPaO_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ale/ProjectWorkPaO/build/Desktop-Debug",
+		"source" : "/home/ale/ProjectWorkPaO"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
